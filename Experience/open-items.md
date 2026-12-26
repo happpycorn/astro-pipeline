@@ -32,6 +32,20 @@ Collected on 2026-12-26 from both project logs while the programs were merged. O
 | IC 2163 `restored` | F555W with a new GraXpert run | F814W |
 | N159 exposure rule `159S` | Unit test | No exposures of N159 are left on the disks to try it on |
 
+## One environment instead of three
+
+`jwst_env`, `hst_env` and `stpsf_env` can probably become one. On 2026-12-26 `uv pip compile` for Python 3.12 found one set that satisfies all three. Nothing was installed or compared yet.
+
+Input: `requirements-jwst.txt` with `numpy<2.4` in place of its NumPy pin, plus `drizzlepac==3.11.0`, `stwcs==1.7.7` and `stpsf==2.2.0`. Do not pin `gwcs`: JWST 1.20.2 needs a version below 0.27.
+
+| From | Main changes |
+|---|---|
+| `jwst_env` | numpy 2.4.4 to 2.3.5, tweakwcs 0.8.12 to 0.9.4. Try pinning tweakwcs to 0.8.12 |
+| `hst_env` | numpy 2.4.2 to 2.3.5, scipy 1.18.1 to 1.17.1, gwcs 1.0.4 to 0.26.1, tweakwcs as above |
+| `stpsf_env` | astropy 8.0.1 to 7.2.0, photutils 3.0.0 to 2.3.0, scipy 1.18.1 to 1.17.1, poppy 1.1.2 to 1.2.1 |
+
+Build it as a separate folder and keep the three until these agree with the saved results: all tests, `n159 picture --verify`, IC 2163 version 20, L483 version 11, Hubble `matched F439W`, a Stage 3 mosaic with TweakReg, and an STPSF stamp. Then `STPSF_PYTHON` in `config.py`, the requirement files and the guides need the new name. `telescopes/hst/__main__.py` sets its own thread counts and must keep them.
+
 ## Labels to watch
 
 - `L483/F444W/04_stage3/` mixes six F470N exposures into F444W. The program now selects by FILTER and PUPIL. The old folder is unchanged.

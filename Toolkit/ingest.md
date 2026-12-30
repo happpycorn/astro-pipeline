@@ -41,3 +41,23 @@ To process only named filters, add `--filters F115W F140M`. Explicit names overr
 | `04_stage3/*final_i2d.fits` | Inspect [stacking and background](stacking.md) before alignment. |
 
 Keep the [Stage 1/2](../telescopes/jwst/pipeline12.py) success and failure counts from the log. A partially successful batch can reach Stage 3. In `<target>/_run_manifests/run_*.json`, inspect each `band_status` entry and its detail even when the overall status is `complete`. The snapshot records selected tasks, options and configuration. Preserve the full task file separately for the search coordinates.
+
+## Sky surveys
+
+NSNS (narrowband, no stars) and CTA-FRAM (B, V, R with stars) come as HiPS tiles that are already stacked and linear. `frame.json` is the WCS of the final picture with `NAXIS1` and `NAXIS2`.
+
+```bash
+astro_env/bin/python -m telescopes.nsns tiles frame.json --order 5
+```
+
+```bash
+astro_env/bin/python -m telescopes.nsns download frame.json --bands vc halpha oiii sii --folder nsns
+```
+
+```bash
+astro_env/bin/python -m telescopes.nsns mosaic frame.json --bands vc halpha oiii sii --folder nsns -o mosaics
+```
+
+`telescopes.fram` takes the same steps with `--bands R V B`. Look at the number of tiles before the download. Finished tiles are kept, so it can be started again. Read [what each survey removed](../Experience/Topics/surveys.md) before correcting a background, and the licence before using a picture: NSNS is CC BY-NC-SA 4.0.
+
+ZTF images of a moving object are in [the guide for moving objects](moving.md).

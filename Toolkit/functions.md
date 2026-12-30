@@ -30,6 +30,10 @@ Look here before writing a function. If something close exists, give it a parame
 | Tone of a galaxy with faint light | [luminance.py](luminance.py) | Keeps signed faint light and measured grain |
 | Color operations | [color.py](color.py) | sRGB curves, luminance transfer, Screen, palettes |
 | Stars over the picture, crop, export | [finish.py](finish.py), [export.py](export.py) | |
+| Positions of a solar system object | [ephemeris.py](ephemeris.py) | JPL Horizons, with a cache. `Track` interpolates directions |
+| Survey tiles on any frame | [hips.py](hips.py) | HiPS download that can be continued, area-true resampling |
+| A map beyond the edge of its survey | [extend.py](extend.py) | Robust linear fit in the overlap |
+| Nights of a moving object | [moving.py](moving.py) | Averages, brightness curve, ribbon, dates. See [the guide](moving.md) |
 | C++ kernels | [native.py](native.py), [cpp](cpp/) | Compiled on first use, cached outside the repository |
 
 ## JWST: `python -m telescopes.jwst`
@@ -56,6 +60,20 @@ Look here before writing a function. If something close exists, give it a parame
 | Star widths, sky tiles, sky constants | [measure.py](../telescopes/hst/measure.py), [psf.py](../telescopes/hst/psf.py), [sky.py](../telescopes/hst/sky.py), [background.py](../telescopes/hst/background.py) |
 | Mosaic of several cameras | [combine.py](../telescopes/hst/combine.py), [edges.py](../telescopes/hst/edges.py), [borders.py](../telescopes/hst/borders.py) |
 | Independent halves, noise, denoising | [halves.py](../telescopes/hst/halves.py), [denoise.py](../telescopes/hst/denoise.py) |
+
+## ZTF: `python -m telescopes.ztf`
+
+| Job | Module |
+|---|---|
+| Exposures along a track | [scout.py](../telescopes/ztf/scout.py) |
+| Best exposure per night and filter | [selection.py](../telescopes/ztf/selection.py) |
+| Cutouts of exposure, reference and mask | [downloader.py](../telescopes/ztf/downloader.py) |
+| Subtract the stars, mask what is left, level the sky, score | [clean.py](../telescopes/ztf/clean.py), [subtract.py](../telescopes/ztf/subtract.py), [masks.py](../telescopes/ztf/masks.py), [sky.py](../telescopes/ztf/sky.py) |
+| Join the exposures of a night, contact sheet | [night.py](../telescopes/ztf/night.py), [sheet.py](../telescopes/ztf/sheet.py) |
+
+## Sky surveys: `python -m telescopes.nsns`, `python -m telescopes.fram`
+
+Both only name their bands, in [nsns/settings.py](../telescopes/nsns/settings.py) and [fram/settings.py](../telescopes/fram/settings.py). The work is in [hips.py](hips.py). Another survey needs one such file.
 
 ## How the versions were merged on 2026-12-26
 

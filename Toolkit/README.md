@@ -16,6 +16,8 @@ Start with the product you have. Run `astro_env/bin/python -m Toolkit --help` to
 | Bright stars, halos or diffraction spikes | Star subtraction, residual checks or a display star layer | [Stars](stars.md) · `star-model`, `subtract-stars` |
 | A single band or a starless layer | A PSF and a controlled restoration trial | [Deconvolution](restoration.md) · `restore` |
 | Several bands on the same grid | Continuum and feature layers | [Separation](separation.md) |
+| The name of a comet or asteroid | Its nightly images along the path | [Moving objects](moving.md) · `python -m telescopes.ztf` |
+| A frame of many degrees | A linear background from sky surveys | [Sky surveys](ingest.md#sky-surveys) |
 | Bands, components or separate luminance and color layers | A color composite and final image | [Color](color.md) · `rgb`, `recolor`, `screen` |
 
 ## Choosing a processing path

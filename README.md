@@ -1,6 +1,6 @@
 # astro-pipeline
 
-Build mosaics from JWST and Hubble exposures, diagnose uneven backgrounds, and turn registered bands into layered color images. Other telescopes can be added. Start with the inputs you already have.
+Build mosaics from JWST and Hubble exposures, diagnose uneven backgrounds, and turn registered bands into layered color images. Sky surveys give wide backgrounds and the paths of moving objects. Other telescopes can be added. Start with the inputs you already have.
 
 | [Toolkit · 做圖](Toolkit/README.md) | [Experience · 查經驗](Experience/README.md) |
 |---|---|
@@ -11,6 +11,8 @@ Build mosaics from JWST and Hubble exposures, diagnose uneven backgrounds, and t
 | [Run a deconvolution trial](Toolkit/restoration.md) | [How did the N159 restoration branches differ?](Experience/Topics/restoration.md) |
 | [Separate continuum and features](Toolkit/separation.md) | [Which spectral models were used?](Experience/Topics/color.md) |
 | [Assemble RGB, transfer luminance and add stars](Toolkit/color.md) | [How can I reproduce N159 version 55?](Experience/Projects/n159/README.md) |
+| [Follow a comet or an asteroid](Toolkit/moving.md) | [Why was the comet tail cut?](Experience/Topics/moving.md) |
+| [Use a sky survey as background](Toolkit/ingest.md#sky-surveys) | [How do two surveys join without a seam?](Experience/Topics/surveys.md) |
 
 [中文操作手冊](PIPELINE.md) · [N159 成品與重建](Experience/Projects/n159/README.md) · [原始實驗筆記](NOTES.md)
 
@@ -45,6 +47,8 @@ Direct dependencies are in [requirements.in](requirements.in), and [requirements
 | [Toolkit](Toolkit/) | Operations for any telescope: common grid, PSF, stars, separation, restoration, tone, color, export | `python -m Toolkit --help` |
 | [telescopes/jwst](telescopes/jwst/) | JWST download, calibration, stacking and alignment | `python -m telescopes.jwst run`, `python -m telescopes.jwst --help` |
 | [telescopes/hst](telescopes/hst/) | Hubble cosmic rays, registration, drizzle, sky and mosaics | `astro_env/bin/python -m telescopes.hst ic2163` |
+| [telescopes/ztf](telescopes/ztf/) | ZTF images of a moving object, without stars | `python -m telescopes.ztf --help` |
+| [telescopes/nsns](telescopes/nsns/), [telescopes/fram](telescopes/fram/) | Tiles of two sky surveys on any frame | `python -m telescopes.nsns --help`, `python -m telescopes.fram --help` |
 | [targets](targets/) | Values and step list of each finished picture | `python -m targets` |
 
 A new telescope gets its own folder under `telescopes/` for download and calibration. Everything after the calibrated mosaic is shared. The programs from before the merge are at tag `before-unify`.

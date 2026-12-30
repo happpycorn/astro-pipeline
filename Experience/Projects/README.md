@@ -11,6 +11,7 @@ Paths in backticks below are on the external observation disk, relative to `ROOT
 | [L483](#l483) | [Version 11 in the N159 order](l483/README.md), [recipe](../../targets/l483.py) | Check PUPIL as well as FILTER: the old F444W mosaic contains F470N exposures. |
 | [NGC 5134](#ngc-5134) | [Pseudo-RGB projection](../../targets/ngc5134.py) | A high-background band can be useful as its own layer. |
 | [Terzan 5 and NGC 6528](#crowded-fields) | [Crowded-field history](../Topics/background.md#crowded-fields-and-galaxies) | Inspect how many usable boxes and overlap constraints support a fit. |
+| C/2017 K2 (PANSTARRS) | [Version 22](c2017-k2/README.md), [recipe](../../targets/k2.py) | Follow the light of the tail through every step. Join surveys while they are linear. |
 | [SN 2025wny](#sn-2025wny) | Local LRGB inputs and diagrams | Check the reorganized data tree before trying to replay a run. |
 
 Every target with a recipe is listed by `python -m targets`. What is still unsolved is in [open items](../open-items.md).

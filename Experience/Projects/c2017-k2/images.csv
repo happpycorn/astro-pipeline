@@ -1,0 +1,597 @@
+date_utc,source,site,telescope,jd_utc,own_light,days_since_previous
+2018-03-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458199.0100694112,yes,
+2018-03-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458203.895648111,yes,4.885579
+2018-03-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458204.978055511,no,1.082407
+2018-03-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458205.997673611,yes,1.019618
+2018-03-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458206.998854211,yes,1.001181
+2018-03-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458207.959675911,yes,0.960822
+2018-04-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458209.9980671112,yes,2.038391
+2018-04-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458211.0005787113,yes,1.002512
+2018-04-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458211.954664311,yes,0.954086
+2018-04-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458216.891655111,yes,4.936991
+2018-04-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458218.918425911,yes,2.026771
+2018-04-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458224.941192111,yes,6.022766
+2018-04-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458228.9729514113,yes,4.031759
+2018-04-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458231.761527811,yes,2.788576
+2018-04-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458234.993437511,yes,3.231910
+2018-04-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458235.886932911,yes,0.893495
+2018-04-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458237.889872711,yes,2.002940
+2018-05-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458244.926620411,yes,7.036748
+2018-05-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458246.867141211,yes,1.940521
+2018-05-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458247.872013911,yes,1.004873
+2018-05-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458249.865243011,yes,1.993229
+2018-05-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458252.905775511,yes,3.040533
+2018-05-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458255.910486111,yes,3.004711
+2018-05-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458257.929166711,yes,2.018681
+2018-05-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458258.844409711,yes,0.915243
+2018-05-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458259.9519444113,yes,1.107535
+2018-05-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458261.844571711,yes,1.892627
+2018-05-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458266.812025511,yes,4.967454
+2018-05-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458268.912986111,yes,2.100961
+2018-05-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458269.830034711,yes,0.917049
+2018-06-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458271.907592611,yes,2.077558
+2018-06-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458272.824479211,yes,0.916887
+2018-06-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458273.916006911,yes,1.091528
+2018-06-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458275.916365711,no,2.000359
+2018-06-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458276.851747711,yes,0.935382
+2018-06-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458278.824386611,yes,1.972639
+2018-06-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458279.849861111,yes,1.025474
+2018-06-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458280.7830440113,yes,0.933183
+2018-06-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458281.7823032113,yes,0.999259
+2018-06-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458282.8449884113,yes,1.062685
+2018-06-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458283.863819411,yes,1.018831
+2018-06-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458284.7586690113,yes,0.894850
+2018-06-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458285.889618011,yes,1.130949
+2018-06-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458287.768402811,yes,1.878785
+2018-06-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458297.743761611,no,9.975359
+2018-06-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458298.7372801113,yes,0.993519
+2018-06-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458299.702615711,yes,0.965336
+2018-07-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458300.9519444113,yes,1.249329
+2018-07-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458301.765520811,yes,0.813576
+2018-07-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458303.843206011,yes,2.077685
+2018-07-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458304.7202662113,yes,0.877060
+2018-07-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458305.723217611,yes,1.002951
+2018-07-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458306.8482292113,yes,1.125012
+2018-07-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458307.685532411,yes,0.837303
+2018-07-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458308.7187616113,yes,1.033229
+2018-07-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458310.846134211,yes,2.127373
+2018-07-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458311.685694411,yes,0.839560
+2018-07-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458312.725324111,yes,1.039630
+2018-07-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458313.720254611,no,0.994931
+2018-07-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458314.7187616113,no,0.998507
+2018-07-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458315.8252662113,no,1.106505
+2018-07-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458316.729328711,yes,0.904062
+2018-07-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458317.850219911,yes,1.120891
+2018-07-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458318.870694411,yes,1.020475
+2018-07-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458323.756990711,yes,4.886296
+2018-07-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458324.744490711,yes,0.987500
+2018-07-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458325.743125011,yes,0.998634
+2018-07-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458326.681400511,yes,0.938275
+2018-07-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458327.703055511,yes,1.021655
+2018-07-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458328.685231511,yes,0.982176
+2018-07-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458329.823807911,yes,1.138576
+2018-07-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458330.6966204112,yes,0.872813
+2018-08-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458331.702476811,yes,1.005856
+2018-08-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458332.701504611,yes,0.999028
+2018-08-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458337.830416711,yes,5.128912
+2018-08-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458340.678333311,yes,2.847917
+2018-08-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458343.812025511,yes,3.133692
+2018-08-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458346.827338011,yes,3.015312
+2018-08-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458350.700868011,yes,3.873530
+2018-08-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458351.656898111,yes,0.956030
+2018-08-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458352.699756911,yes,1.042859
+2018-08-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458353.723969911,yes,1.024213
+2018-08-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458354.662893511,yes,0.938924
+2018-08-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458355.7605324113,yes,1.097639
+2018-08-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458356.703217611,yes,0.942685
+2018-08-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458357.739398111,yes,1.036180
+2018-08-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458358.766759211,yes,1.027361
+2018-08-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458359.701134211,no,0.934375
+2018-08-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458361.671689811,yes,1.970556
+2018-09-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458362.663182911,yes,0.991493
+2018-09-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458363.679930511,yes,1.016748
+2018-09-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458364.676192111,yes,0.996262
+2018-09-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458365.638263911,yes,0.962072
+2018-09-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458366.7037037113,yes,1.065440
+2018-09-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458368.6440046113,yes,1.940301
+2018-09-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458369.656805511,yes,1.012801
+2018-09-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458370.657592611,yes,1.000787
+2018-09-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458371.642384211,yes,0.984792
+2018-09-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458372.6454861113,yes,1.003102
+2018-09-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458373.653981511,yes,1.008495
+2018-09-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458374.635544011,yes,0.981562
+2018-09-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458375.679780111,yes,1.044236
+2018-09-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458376.679780111,yes,1.000000
+2018-09-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458377.658483811,yes,0.978704
+2018-09-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458381.657835611,yes,3.999352
+2018-09-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458382.658680511,yes,1.000845
+2018-09-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458383.660902811,yes,1.002222
+2018-09-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458384.643414311,yes,0.982511
+2018-09-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458385.619560211,yes,0.976146
+2018-09-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458386.621631911,yes,1.002072
+2018-09-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458387.619699111,yes,0.998067
+2018-09-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458388.617523111,yes,0.997824
+2018-09-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458389.618182911,yes,1.000660
+2018-09-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458390.6384028113,no,1.020220
+2018-09-29,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458390.776749136,yes,0.138346
+2018-10-01,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458392.774220736,yes,1.997472
+2018-10-03,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458394.771633311,yes,1.997413
+2018-10-05,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458396.7803188358,yes,2.008686
+2018-10-09,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458400.7637731982,yes,3.983454
+2018-10-11,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458402.7620559614,yes,1.998283
+2018-10-17,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458408.758911636,yes,5.996856
+2018-10-21,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458412.750448336,yes,3.991537
+2018-10-23,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458414.740754161,yes,1.990306
+2018-11-02,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458424.730356061,yes,9.989602
+2018-11-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458425.577361111,yes,0.847005
+2018-11-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458428.592175911,yes,3.014815
+2018-11-06,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458428.7047311277,yes,0.112555
+2018-11-08,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458430.7204593276,yes,2.015728
+2018-11-10,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458432.713441294,yes,1.992982
+2018-11-12,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458434.722355061,yes,2.008914
+2018-11-14,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458436.7077135323,yes,1.985358
+2019-01-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458493.053356511,yes,56.345643
+2019-01-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458507.033738411,yes,13.980382
+2019-01-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458510.055578711,yes,3.021840
+2019-01-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458513.0370486113,yes,2.981470
+2019-02-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458527.033518511,yes,13.996470
+2019-02-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458539.0325579112,yes,11.999039
+2019-02-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458540.991550911,yes,1.958993
+2019-02-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458541.9542708113,yes,0.962720
+2019-03-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458543.996782411,yes,2.042512
+2019-03-04,CFHT,"Maunakea, Hawaii",CFHT (MegaCam),2458547.143719248,yes,3.146937
+2019-03-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458548.049490711,yes,0.905771
+2019-03-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458558.872546311,yes,10.823056
+2019-03-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458567.927905111,yes,9.055359
+2019-03-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458568.9276505113,yes,0.999745
+2019-03-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458569.912662011,yes,0.985011
+2019-03-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458572.9695139113,yes,3.056852
+2019-03-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458573.930185211,yes,0.960671
+2019-04-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458575.9454398113,yes,2.015255
+2019-04-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458580.949317111,yes,5.003877
+2019-04-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458582.909965311,yes,1.960648
+2019-04-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458583.9060069113,yes,0.996042
+2019-04-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458584.9101736112,yes,1.004167
+2019-04-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458585.8949305112,yes,0.984757
+2019-04-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458586.9521296113,yes,1.057199
+2019-04-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458587.950335611,yes,0.998206
+2019-04-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458588.955544011,yes,1.005208
+2019-04-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458596.9059954113,yes,7.950451
+2019-04-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458600.973958311,yes,4.067963
+2019-05-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458605.935729211,yes,4.961771
+2019-05-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458606.850972211,yes,0.915243
+2019-05-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458608.943923611,yes,2.092951
+2019-05-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458612.903738411,yes,3.959815
+2019-05-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458616.9098148113,yes,4.006076
+2019-05-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458617.8459028113,yes,0.936088
+2019-05-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458618.744201411,yes,0.898299
+2019-05-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458627.886458311,yes,9.142257
+2019-05-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458628.868680511,yes,0.982222
+2019-05-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458632.821412011,yes,3.952731
+2019-05-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458633.844120411,yes,1.022708
+2019-06-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458635.8726042113,yes,2.028484
+2019-06-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458636.827164311,yes,0.954560
+2019-06-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458639.8046296113,yes,2.977465
+2019-06-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458642.786828711,yes,2.982199
+2019-06-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458645.802743011,yes,3.015914
+2019-06-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458646.7876967113,yes,0.984954
+2019-06-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458647.750567111,yes,0.962870
+2019-06-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458648.744895811,yes,0.994329
+2019-06-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458649.758588011,yes,1.013692
+2019-06-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458650.811898111,yes,1.053310
+2019-06-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458651.8068518112,yes,0.994954
+2019-06-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458652.678020811,yes,0.871169
+2019-06-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458653.854456011,yes,1.176435
+2019-06-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458654.718067111,yes,0.863611
+2019-06-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458655.766539311,yes,1.048472
+2019-06-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458657.746782411,yes,1.980243
+2019-06-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458658.721782411,yes,0.975000
+2019-06-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458660.700300911,yes,1.978518
+2019-06-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458661.8246065113,yes,1.124306
+2019-06-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458662.724872711,yes,0.900266
+2019-06-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458663.827210611,yes,1.102338
+2019-07-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458665.739108811,yes,1.911898
+2019-07-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458666.747245411,yes,1.008137
+2019-07-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458667.808669011,yes,1.061424
+2019-07-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458668.791018511,yes,0.982350
+2019-07-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458669.791111111,yes,1.000093
+2019-07-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458670.791550911,yes,1.000440
+2019-07-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458671.6945023113,yes,0.902951
+2019-07-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458672.718333311,yes,1.023831
+2019-07-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458673.7193287113,yes,1.000995
+2019-07-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458674.852361111,yes,1.133032
+2019-07-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458675.762453711,yes,0.910093
+2019-07-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458676.746759211,yes,0.984306
+2019-07-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458677.718703711,yes,0.971944
+2019-07-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458678.724745411,yes,1.006042
+2019-07-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458680.767916711,yes,2.043171
+2019-07-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458681.679849511,yes,0.911933
+2019-07-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458682.6815625113,yes,1.001713
+2019-07-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458683.7474190113,yes,1.065857
+2019-07-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458684.737638911,yes,0.990220
+2019-07-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458685.839062511,yes,1.101424
+2019-07-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458688.831724511,yes,2.992662
+2019-07-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458689.681192111,yes,0.849468
+2019-07-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458691.705254611,yes,2.024062
+2019-07-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458695.806423611,yes,4.101169
+2019-08-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458696.763298611,yes,0.956875
+2019-08-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458697.800497711,yes,1.037199
+2019-08-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458698.6851852112,no,0.884688
+2019-08-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458699.7814583112,yes,1.096273
+2019-08-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458700.761388911,yes,0.979931
+2019-08-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458701.810081011,yes,1.048692
+2019-08-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458702.781238411,yes,0.971157
+2019-08-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458703.783113411,yes,1.001875
+2019-08-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458704.683206011,yes,0.900093
+2019-08-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458705.682187511,yes,0.998982
+2019-08-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458710.6617708113,yes,4.979583
+2019-08-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458711.663368011,yes,1.001597
+2019-08-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458712.658935211,yes,0.995567
+2019-08-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458713.741342611,yes,1.082407
+2019-08-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458714.662627311,yes,0.921285
+2019-08-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458717.764224511,yes,3.101597
+2019-08-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458718.684814811,yes,0.920590
+2019-08-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458719.764884211,yes,1.080069
+2019-08-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458720.663125011,yes,0.898241
+2019-08-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458721.7648148113,yes,1.101690
+2019-08-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458722.764710611,yes,0.999896
+2019-08-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458723.789201411,yes,1.024491
+2019-08-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458724.789259211,yes,1.000058
+2019-08-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458725.704629611,no,0.915370
+2019-08-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458726.764652811,yes,1.060023
+2019-09-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458727.6365625113,yes,0.871910
+2019-09-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458728.670463011,yes,1.033900
+2019-09-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458730.665601811,yes,1.995139
+2019-09-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458731.6321875113,yes,0.966586
+2019-09-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458732.639282411,yes,1.007095
+2019-09-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458733.660046311,yes,1.020764
+2019-09-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458736.772708311,yes,3.112662
+2019-09-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458737.641365711,yes,0.868657
+2019-09-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458738.6533912113,yes,1.012026
+2019-09-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458739.6415856113,yes,0.988194
+2019-09-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458740.638159711,yes,0.996574
+2019-09-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458741.637789311,yes,0.999630
+2019-09-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458743.639027811,yes,2.001239
+2019-09-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458745.638576411,yes,1.999549
+2019-09-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458746.646169011,yes,1.007593
+2019-09-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458747.652465311,yes,1.006296
+2019-09-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458748.651469911,yes,0.999005
+2019-09-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458749.652673611,yes,1.001204
+2019-09-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458750.654351811,yes,1.001678
+2019-09-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458751.651990711,yes,0.997639
+2019-10-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458758.636446711,yes,6.984456
+2019-10-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458761.615613411,yes,2.979167
+2019-10-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458764.701504611,yes,3.085891
+2019-10-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458772.621064811,yes,7.919560
+2019-10-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458775.600104211,yes,2.979039
+2019-10-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458776.6147106113,yes,1.014606
+2019-10-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458778.620983811,yes,2.006273
+2019-10-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458779.590439811,yes,0.969456
+2019-10-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458782.612500011,yes,3.022060
+2019-11-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458790.611655111,yes,7.999155
+2019-11-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458803.591782411,yes,12.980127
+2019-11-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458812.615879611,yes,9.024097
+2019-12-17,HST,Earth orbit,Hubble Space Telescope (WFC3),2458834.579044906,yes,21.963165
+2020-01-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458852.053044011,yes,17.473999
+2020-01-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458855.0734954113,yes,3.020451
+2020-01-24,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458873.126458561,yes,18.052963
+2020-01-31,Catalina,"Mt. Bigelow, Arizona",Catalina Schmidt (703),2458880.041493303,yes,6.915035
+2020-02-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458887.0572222113,yes,7.015729
+2020-02-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458895.030000011,yes,7.972778
+2020-02-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458905.033298611,yes,10.003299
+2020-02-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458909.005648111,yes,3.972349
+2020-03-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458914.9656134113,yes,5.959965
+2020-03-06,Catalina,"Mt. Bigelow, Arizona",Catalina Schmidt (703),2458915.013467493,yes,0.047854
+2020-03-14,HST,Earth orbit,Hubble Space Telescope (WFC3),2458923.3671487593,yes,8.353681
+2020-03-24,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2458933.134671761,yes,9.767523
+2020-03-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458939.977314811,yes,6.842643
+2020-04-03,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2458943.1063488005,yes,3.129034
+2020-04-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458943.931169011,yes,0.824820
+2020-04-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458953.949745411,yes,10.018576
+2020-04-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458955.010949111,yes,1.061204
+2020-04-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458955.936585611,yes,0.925637
+2020-04-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458956.991620411,yes,1.055035
+2020-04-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458961.944016211,yes,4.952396
+2020-04-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458962.9763889113,yes,1.032373
+2020-04-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458963.956018511,yes,0.979630
+2020-04-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458964.893773111,yes,0.937755
+2020-04-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458965.9252315112,yes,1.031458
+2020-04-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458967.909236111,yes,1.984005
+2020-04-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458968.929178211,yes,1.019942
+2020-05-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458970.9072106113,yes,1.978032
+2020-05-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458971.9099074113,yes,1.002697
+2020-05-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458972.9249768113,yes,1.015069
+2020-05-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458973.848958311,yes,0.923981
+2020-05-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458974.851423611,yes,1.002465
+2020-05-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458975.9353704113,yes,1.083947
+2020-05-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458976.9660764113,yes,1.030706
+2020-05-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458977.936192111,no,0.970116
+2020-05-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458981.913692111,yes,3.977500
+2020-05-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458983.8681481113,yes,1.954456
+2020-05-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458985.902777811,yes,2.034630
+2020-05-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458992.925358811,yes,7.022581
+2020-05-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458995.931412011,yes,3.006053
+2020-05-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458996.8034143113,yes,0.872002
+2020-05-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458997.933576411,yes,1.130162
+2020-05-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2458998.819560211,yes,0.885984
+2020-06-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459001.9134375113,yes,3.093877
+2020-06-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459002.936273111,yes,1.022836
+2020-06-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459004.801331011,yes,1.865058
+2020-06-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459009.7887268113,yes,4.987396
+2020-06-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459011.783194411,yes,1.994468
+2020-06-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459012.783645811,yes,1.000451
+2020-06-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459013.749016211,yes,0.965370
+2020-06-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459014.765057911,yes,1.016042
+2020-06-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459015.8282523113,yes,1.063194
+2020-06-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459018.766851811,yes,2.938599
+2020-06-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459019.787488411,yes,1.020637
+2020-06-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459020.782847211,yes,0.995359
+2020-06-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459022.758356511,yes,1.975509
+2020-06-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459023.8066551113,yes,1.048299
+2020-06-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459024.764108811,yes,0.957454
+2020-06-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459025.831342611,yes,1.067234
+2020-06-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459026.781469911,yes,0.950127
+2020-06-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459028.7611921113,yes,1.979722
+2020-07-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459033.716585611,yes,4.955393
+2020-07-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459034.826967611,yes,1.110382
+2020-07-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459035.810555511,no,0.983588
+2020-07-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459038.720416711,yes,2.909861
+2020-07-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459041.719224511,yes,2.998808
+2020-07-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459045.790185211,yes,4.070961
+2020-07-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459047.766516211,yes,1.976331
+2020-07-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459048.782824111,yes,1.016308
+2020-07-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459049.810995411,yes,1.028171
+2020-07-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459050.7665741113,yes,0.955579
+2020-07-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459051.808125011,yes,1.041551
+2020-07-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459052.762476811,yes,0.954352
+2020-07-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459053.8039699113,yes,1.041493
+2020-07-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459054.756736111,yes,0.952766
+2020-07-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459055.747627311,yes,0.990891
+2020-07-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459056.706203711,yes,0.958576
+2020-07-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459057.681076411,yes,0.974873
+2020-07-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459059.787812511,yes,2.106736
+2020-07-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459060.701689811,yes,0.913877
+2020-07-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459061.678067111,yes,0.976377
+2020-08-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459062.687592611,yes,1.009526
+2020-08-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459063.658611111,yes,0.971018
+2020-08-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459065.676875011,yes,2.018264
+2020-08-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459066.700613411,yes,1.023738
+2020-08-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459067.6719097113,yes,0.971296
+2020-08-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459068.699560211,yes,1.027650
+2020-08-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459071.6832292113,yes,2.983669
+2020-08-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459072.699861111,yes,1.016632
+2020-08-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459073.7051157113,yes,1.005255
+2020-08-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459074.6814815113,yes,0.976366
+2020-08-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459075.699305511,yes,1.017824
+2020-08-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459076.681956011,yes,0.982650
+2020-08-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459077.6558102113,yes,0.973854
+2020-08-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459078.677442111,yes,1.021632
+2020-08-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459079.6750579113,yes,0.997616
+2020-08-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459080.680821711,yes,1.005764
+2020-08-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459081.6773958113,yes,0.996574
+2020-08-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459082.665659711,yes,0.988264
+2020-08-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459084.677789311,yes,2.012130
+2020-08-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459091.706180511,yes,7.028391
+2020-09-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459093.640104211,yes,1.933924
+2020-09-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459094.656516211,yes,1.016412
+2020-09-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459095.656956011,yes,1.000440
+2020-09-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459096.662997711,yes,1.006042
+2020-09-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459097.700694411,yes,1.037697
+2020-09-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459098.660983811,yes,0.960289
+2020-09-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459106.702719911,yes,8.041736
+2020-09-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459111.6565509113,no,4.953831
+2020-09-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459112.645428211,yes,0.988877
+2020-09-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459113.658287011,yes,1.012859
+2020-09-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459114.680717611,yes,1.022431
+2020-09-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459115.6541204113,yes,0.973403
+2020-09-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459116.6983102113,yes,1.044190
+2020-09-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459117.6307870112,yes,0.932477
+2020-09-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459118.701388911,yes,1.070602
+2020-09-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459119.657060211,yes,0.955671
+2020-09-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459120.7028704113,yes,1.045810
+2020-09-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459121.657175911,yes,0.954305
+2020-10-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459123.6137731113,yes,1.956597
+2020-10-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459124.6405440113,yes,1.026771
+2020-10-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459126.684421311,yes,2.043877
+2020-10-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459128.658171311,yes,1.973750
+2020-10-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459129.750092611,yes,1.091921
+2020-10-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459130.635949111,yes,0.885856
+2020-10-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459131.601238411,yes,0.965289
+2020-10-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459134.659733811,yes,3.058495
+2020-10-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459136.663206011,yes,2.003472
+2020-10-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459137.6189699112,yes,0.955764
+2020-10-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459139.5959028113,yes,1.976933
+2020-10-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459141.613831011,yes,2.017928
+2020-10-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459142.616805511,yes,1.002974
+2020-10-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459143.6440741112,yes,1.027269
+2020-10-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459145.617916711,yes,1.973843
+2020-10-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459146.610763911,yes,0.992847
+2020-10-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459150.618090311,yes,4.007326
+2020-10-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459153.5805671113,yes,2.962477
+2020-11-01,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459154.7040804112,yes,1.123513
+2020-11-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459155.633981511,yes,0.929901
+2020-11-03,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459156.710353511,yes,1.076372
+2020-11-06,LCO,"McDonald Observatory, Texas",LCO 0.4 m,2459159.561928472,yes,2.851575
+2020-11-09,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459162.699580636,yes,3.137652
+2020-11-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459164.638854211,yes,1.939274
+2020-12-18,HST,Earth orbit,Hubble Space Telescope (WFC3),2459202.4632257908,yes,37.824372
+2021-01-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459219.049155111,yes,16.585929
+2021-01-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459229.047025511,yes,9.997870
+2021-01-16,LCO,"McDonald Observatory, Texas",LCO 0.4 m,2459231.0337795215,yes,1.986754
+2021-01-16,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459231.1508291946,yes,0.117050
+2021-01-22,LCO,"Teide Observatory, Tenerife",LCO 0.4 m,2459236.7851191983,yes,5.634290
+2021-01-31,Catalina,"Mt. Bigelow, Arizona",Catalina Schmidt (703),2459246.0473420783,yes,9.262223
+2021-02-01,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459247.156454261,yes,1.109112
+2021-02-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459249.014189811,yes,1.857736
+2021-02-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459250.996967611,yes,1.982778
+2021-02-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459253.034675911,yes,2.037708
+2021-02-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459259.032743011,yes,5.998067
+2021-02-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459268.948356511,yes,9.915613
+2021-03-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459276.028425911,yes,7.080069
+2021-03-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459280.907893511,yes,4.879468
+2021-03-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459291.885544011,yes,10.977650
+2021-03-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459298.930069411,yes,7.044525
+2021-03-29,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459302.947314811,yes,4.017245
+2021-04-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459307.944814811,yes,4.997500
+2021-04-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459308.970231511,yes,1.025417
+2021-04-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459310.974594911,yes,2.004363
+2021-04-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459313.954722211,yes,2.980127
+2021-04-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459314.965636611,yes,1.010914
+2021-04-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459315.9469213113,yes,0.981285
+2021-04-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459316.890081011,yes,0.943160
+2021-04-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459319.948807911,yes,3.058727
+2021-04-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459320.947025511,yes,0.998218
+2021-04-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459321.894953711,yes,0.947928
+2021-04-18,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459322.947696711,yes,1.052743
+2021-04-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459323.968981511,yes,1.021285
+2021-04-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459324.781539311,yes,0.812558
+2021-04-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459334.905289311,yes,10.123750
+2021-05-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459337.906585611,yes,3.001296
+2021-05-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459341.867939811,no,3.961354
+2021-05-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459343.8656250113,yes,1.997685
+2021-05-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459345.905266211,yes,2.039641
+2021-05-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459349.849687511,yes,3.944421
+2021-05-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459353.892280111,yes,4.042593
+2021-05-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459356.891898111,yes,2.999618
+2021-05-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459359.821030111,yes,2.929132
+2021-05-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459362.795567111,yes,2.974537
+2021-05-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459364.850335611,yes,2.054768
+2021-06-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459366.806285,yes,1.955949
+2021-06-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459368.888484,yes,2.082199
+2021-06-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459370.861944,yes,1.973460
+2021-06-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459375.892407,yes,5.030463
+2021-06-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459377.868148,yes,1.975741
+2021-06-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459384.833009,yes,6.964861
+2021-06-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459385.824722,yes,0.991713
+2021-06-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459386.925116,yes,1.100394
+2021-06-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459390.774491,yes,3.849375
+2021-06-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459391.736956,yes,0.962465
+2021-06-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459392.831134,yes,1.094178
+2021-06-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459393.755706,yes,0.924572
+2021-07-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459399.763484,yes,6.007778
+2021-07-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459400.801806,yes,1.038322
+2021-07-06,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459401.87794,yes,1.076134
+2021-07-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459402.802813,yes,0.924873
+2021-07-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459403.785845,yes,0.983032
+2021-07-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459404.82103,yes,1.035185
+2021-07-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459406.756238,yes,1.935208
+2021-07-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459407.791019,yes,1.034781
+2021-07-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459408.703576,yes,0.912557
+2021-07-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459409.799236,yes,1.095660
+2021-07-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459410.740475,yes,0.941239
+2021-07-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459412.825301,yes,2.084826
+2021-07-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459415.757234,yes,2.931933
+2021-07-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459418.686493,yes,2.929259
+2021-07-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459422.874745,yes,4.188252
+2021-07-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459423.741308,yes,0.866563
+2021-07-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459425.703681,yes,1.962373
+2021-08-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459428.759132,yes,3.055451
+2021-08-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459429.748345,yes,0.989213
+2021-08-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459430.789201,yes,1.040856
+2021-08-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459434.685752,yes,3.896551
+2021-08-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459436.705938,yes,2.020186
+2021-08-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459438.687535,yes,1.981597
+2021-08-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459439.680174,yes,0.992639
+2021-08-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459440.716019,yes,1.035845
+2021-08-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459441.685451,yes,0.969432
+2021-08-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459442.78213,yes,1.096679
+2021-08-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459443.682523,yes,0.900393
+2021-08-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459447.704526,yes,4.022003
+2021-08-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459448.675116,yes,0.970590
+2021-08-23,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459449.693264,yes,1.018148
+2021-08-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459450.696898,yes,1.003634
+2021-08-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459451.697164,yes,1.000266
+2021-08-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459452.799688,yes,1.102524
+2021-08-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459457.723762,yes,4.924074
+2021-09-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459458.707789,yes,0.984027
+2021-09-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459459.686887,yes,0.979098
+2021-09-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459460.697118,yes,1.010231
+2021-09-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459461.704039,yes,1.006921
+2021-09-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459462.763634,yes,1.059595
+2021-09-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459466.726111,yes,3.962477
+2021-09-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459468.661204,yes,1.935093
+2021-09-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459469.708773,yes,1.047569
+2021-09-13,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459470.66184,yes,0.953067
+2021-09-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459471.696192,yes,1.034352
+2021-09-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459473.674144,yes,1.977952
+2021-09-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459474.726134,yes,1.051990
+2021-09-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459476.674005,yes,1.947871
+2021-09-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459477.643206,yes,0.969201
+2021-09-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459479.651748,yes,2.008542
+2021-09-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459484.714549,yes,5.062801
+2021-09-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459485.695174,yes,0.980625
+2021-09-30,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459487.634259,yes,1.939085
+2021-10-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459488.65206,yes,1.017801
+2021-10-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459490.634109,yes,1.982049
+2021-10-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459491.65272,yes,1.018611
+2021-10-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459498.624074111,no,6.971354
+2021-10-17,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459504.631331011,no,6.007257
+2021-10-25,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459512.621273,yes,7.989942
+2021-11-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459521.597766,yes,8.976493
+2021-11-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459522.593148,yes,0.995382
+2021-11-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459525.588866,yes,2.995718
+2021-11-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459527.587662011,no,1.998796
+2021-11-11,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459529.699650011,yes,2.111988
+2021-11-13,Catalina,"Mt. Bigelow, Arizona",Catalina Schmidt (703),2459531.5681200256,yes,1.868470
+2022-02-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459623.042743011,yes,91.474623
+2022-02-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459626.039468,yes,2.996725
+2022-02-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459630.001806,yes,3.962338
+2022-02-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459637.004826,yes,7.003020
+2022-03-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459639.9661,yes,2.961274
+2022-03-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459642.011157,yes,2.045057
+2022-03-11,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459650.1385614946,yes,8.127404
+2022-03-15,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459654.136734061,yes,3.998173
+2022-03-18,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459657.086871611,yes,2.950138
+2022-03-23,ATLAS,"Sutherland, South Africa",ATLAS 0.5 m,2459661.6434054947,yes,4.556534
+2022-04-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459670.999745,yes,9.356340
+2022-04-10,ATLAS,"Rio Hurtado, Chile",ATLAS 0.5 m,2459679.8687967276,yes,8.869052
+2022-04-12,ATLAS,"Sutherland, South Africa",ATLAS 0.5 m,2459681.610120386,yes,1.741324
+2022-04-13,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459683.066949661,yes,1.456829
+2022-04-14,ATLAS,"Rio Hurtado, Chile",ATLAS 0.5 m,2459683.790280086,yes,0.723330
+2022-04-15,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459685.042847611,yes,1.252568
+2022-04-18,ATLAS,"Rio Hurtado, Chile",ATLAS 0.5 m,2459687.830503336,yes,2.787656
+2022-04-19,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459689.032592136,yes,1.202089
+2022-04-21,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459691.075074111,yes,2.042482
+2022-04-23,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459693.047406536,yes,1.972332
+2022-04-25,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459695.045631911,yes,1.998225
+2022-04-27,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459697.105550386,yes,2.059918
+2022-04-29,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459699.059611936,yes,1.954062
+2022-05-01,ATLAS,"Haleakala, Hawaii",ATLAS 0.5 m,2459701.0458070613,yes,1.986195
+2022-05-02,ATLAS,"Sutherland, South Africa",ATLAS 0.5 m,2459701.593518686,yes,0.547712
+2022-05-08,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459707.914803,yes,6.321284
+2022-05-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459708.941863,yes,1.027060
+2022-05-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459709.957951,no,1.016088
+2022-05-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459710.94022,yes,0.982269
+2022-05-15,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459714.942685,yes,4.002465
+2022-05-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459718.818924,yes,3.876239
+2022-05-20,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459719.932141,yes,1.113217
+2022-05-22,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459721.916146,yes,1.984005
+2022-05-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459725.873542,yes,3.957396
+2022-05-28,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459727.920926,yes,2.047384
+2022-05-31,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459730.931979,yes,3.011053
+2022-06-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459731.878935,yes,0.946956
+2022-06-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459733.839896,yes,1.960961
+2022-06-07,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459737.780151,yes,3.940255
+2022-06-09,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459739.858357,yes,2.078206
+2022-06-11,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459741.915625,yes,2.057268
+2022-06-13,ATLAS,"Rio Hurtado, Chile",ATLAS 0.5 m,2459743.695901186,yes,1.780276
+2022-06-16,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459746.9968385943,yes,3.300937
+2022-06-17,ATLAS,"Rio Hurtado, Chile",ATLAS 0.5 m,2459747.730626361,yes,0.733788
+2022-06-20,ATLAS,"Mauna Loa, Hawaii",ATLAS 0.5 m,2459750.899594711,yes,3.168968
+2022-06-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459751.87478,yes,0.975185
+2022-06-24,LCO,"Haleakala, Hawaii",LCO 0.4 m (QHY600),2459754.7889284166,yes,2.914148
+2022-06-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459756.871366,yes,2.082438
+2022-06-27,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459757.794016,yes,0.922650
+2022-07-01,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459761.794086,yes,4.000070
+2022-07-03,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459763.796319,yes,2.002233
+2022-07-04,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459764.816181,yes,1.019862
+2022-07-05,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459765.772801,yes,0.956620
+2022-07-10,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459770.729421,yes,4.956620
+2022-07-12,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459772.795648,yes,2.066227
+2022-07-14,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459774.771308,yes,1.975660
+2022-07-16,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459776.815498,yes,2.044190
+2022-07-19,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459779.73162,yes,2.916122
+2022-07-21,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459781.753762,yes,2.022142
+2022-07-24,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459784.732049,no,2.978287
+2022-07-26,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459786.729236,yes,1.997187
+2022-08-02,ZTF,"Palomar Observatory, California",Palomar 48-inch Samuel Oschin (P48),2459793.75397,yes,7.024734

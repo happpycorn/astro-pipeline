@@ -10,6 +10,8 @@ Look up the symptom first. Each topic links the evidence to the method currently
 | Did subtraction leave wings or did rendering add a halo? | [Stellar trials](Topics/stars.md) | Compare the signed residual, repaired layer and star overlay separately |
 | Are the recovered details repeatable? | [Restoration trials](Topics/restoration.md) | Effective PSF, negative rings, boundary behavior and noise at a fixed stretch |
 | Do the shadows look crushed, smeared, grainy or artificial? | [Dark areas and grain](Topics/shadows.md) | Agreement between undenoised bands, grain by exposure depth and the outer fade |
+| Is the tail of a comet cut, or a night missing? | [Moving objects](Topics/moving.md) | Light against distance from the head before and after each step, gaps in days |
+| Do two surveys meet in a visible seam? | [Wide pictures from surveys](Topics/surveys.md) | Linear fit and correlation in the overlap, blacks and grain on both sides |
 | Can the color change without losing structure? | [Spectral models and color](Topics/color.md) | Loadings, reference luminance, RGB/Y, edge color and whole-frame shadow continuity |
 
 What nobody has solved or tested yet is in [open items](open-items.md). Package versions and what limits them are in [the environment notes](environment.md).

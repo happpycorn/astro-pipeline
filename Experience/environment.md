@@ -18,7 +18,7 @@ Against `jwst_env` only NumPy changed, from 2.4.4 to 2.3.5. Hubble moved to olde
 
 | Check | Result |
 |---|---|
-| All tests | 171 and 27 pass |
+| All tests, on 2026-12-26 | 171 and 27 pass |
 | N159 `picture --verify`, whole frame | Identical to version 55 |
 | L483 `nebula`, `star_layer`, `picture` | Nebula layers identical to version 11. The 16-bit picture differs by one count in 33 pixels, the same with `jwst_env` |
 | IC 2163 `picture` | One count of 65535 in 1438 values of the PNG. The JPEGs differ by at most 3 of 255 in up to 204 values. `jwst_env` gives an identical PNG |

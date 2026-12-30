@@ -4,7 +4,7 @@
 
 [What each module does](functions.md)
 
-Start with the product you have. Run `jwst_env/bin/python -m Toolkit --help` to list the standalone FITS commands. The guides also cover the pipeline and target-specific recipes.
+Start with the product you have. Run `astro_env/bin/python -m Toolkit --help` to list the standalone FITS commands. The guides also cover the pipeline and target-specific recipes.
 
 | I have | I want | Open |
 |---|---|---|
@@ -32,4 +32,4 @@ The six [standalone commands](__main__.py) use NumPy, Astropy and SciPy. The 53A
 
 - Supply floating-point FITS with pixels in `SCI` or the primary image. Use 2D monochrome or channel-first RGB `(3, height, width)` on a common undistorted grid. Grid checks compare shape, FITS WCS and `ROWORDER`. Where metadata is absent, verify orientation and registration yourself.
 - Each result contains float32 pixels, spatial WCS, source basenames in HISTORY and a 2D `FOOTPRINT`. A valid pixel must be finite in every layer and inside all supplied positive footprints. The rest become NaN. `MASKTYPE=VALID` cannot establish original observation coverage for repaired inputs. Preserve original masks, units, DQ, uncertainty arrays and profiles independently.
-- Use a fresh output filename in an existing directory. Budget scratch space there for a second copy of the output. All commands leave the source files in place. Run `jwst_env/bin/python -m Toolkit COMMAND --help` for individual parameters.
+- Use a fresh output filename in an existing directory. Budget scratch space there for a second copy of the output. All commands leave the source files in place. Run `astro_env/bin/python -m Toolkit COMMAND --help` for individual parameters.

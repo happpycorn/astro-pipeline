@@ -9,7 +9,7 @@ Use `python -m telescopes.jwst align` when every selected filter has exactly one
 The target is a folder under `ROOT_DIR`. Use a fresh output directory for every comparison. The command creates that directory and refuses to reuse it.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst align "${TARGET:?}" --bands F115W F140M \
+astro_env/bin/python -m telescopes.jwst align "${TARGET:?}" --bands F115W F140M \
   -o "$HOME/jwst-alignment-trial-01"
 ```
 

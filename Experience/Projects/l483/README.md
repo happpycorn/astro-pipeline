@@ -54,16 +54,16 @@ A small patch of spike residue remains at the upper-right edge. The cropped file
 Every value that belongs to L483 is in [targets/l483.py](../../../targets/l483.py). The functions are shared and live in [Toolkit](../../../Toolkit/README.md). Observations come from the target folder. New files go to `~/scratch/l483`, or to `--work`.
 
 ```bash
-jwst_env/bin/python -m targets l483                  # list the steps in order
-jwst_env/bin/python -m targets l483 all
-jwst_env/bin/python -m targets l483 all --from nebula
+astro_env/bin/python -m targets l483                  # list the steps in order
+astro_env/bin/python -m targets l483 all
+astro_env/bin/python -m targets l483 all --from nebula
 ```
 
 | Step | Writes | Notes |
 |---|---|---|
 | `grid` | `grid/` | Reads the restacked F444W from `07_N159_Order/Bands/` and the other five from their `04_stage3/` |
 | `offsets` | `offsets/` | F470N against F444W. The other bands are only checked |
-| `models` | `psf/` | Needs [the STPSF environment](../../../README.md#run-locally). Then the wings to 60 arcsec |
+| `models` | `psf/` | Needs [the STPSF reference files](../../../README.md#run-locally). Then the wings to 60 arcsec |
 | `stars`, `angles` | `stars/` | Catalog, list of bright stars and spike angles |
 | `subtract` | `starfit/` | Slowest step. Name bands to run some of them |
 | `starless` | `starless/` | StarNet v2 for Windows, then the repairs |

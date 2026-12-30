@@ -9,7 +9,7 @@
 Use your reviewed task file from [ingest](ingest.md). The [main driver](../telescopes/jwst/run.py) command below selects F115W even if disabled and includes download and calibration when there is no existing Stage 3 product.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst run --tasks "$HOME/jwst-5114.json" --filters F115W
+astro_env/bin/python -m telescopes.jwst run --tasks "$HOME/jwst-5114.json" --filters F115W
 ```
 
 One existing final mosaic skips the entire band. Multiple matches block processing. For a Stage 3-only trial, [run_stage_3(target, task)](../telescopes/jwst/mosaic.py) is the Python entry point for existing `03_stage2/*_cal.fits`. This entry point stops after the first coadd. It skips an existing final product and can reuse registered slices.
@@ -39,7 +39,7 @@ For a multi-slice run, inspect the matching `04_stage3/_bg_offsets_cache_*.json`
 To compare the old clipped median and the mode on the same overlapping pixels, set `stage3` to a directory containing registered slices and `report` to a fresh JSON path. [The comparison](../telescopes/jwst/background_check.py) estimates both solutions without rewriting the FITS.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst compare-background "${stage3:?}" \
+astro_env/bin/python -m telescopes.jwst compare-background "${stage3:?}" \
   -o "${report:?}" --limit 48 -k 10
 ```
 

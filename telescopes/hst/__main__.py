@@ -1,8 +1,8 @@
 """Run one step of a Hubble target recipe, inside the HST environment.
 
-  hst_env/bin/python -m telescopes.hst ic2163                     list its steps in order
-  hst_env/bin/python -m telescopes.hst ic2163 sky                 run one step
-  hst_env/bin/python -m telescopes.hst ic2163 all --from sky
+  astro_env/bin/python -m telescopes.hst ic2163                     list its steps in order
+  astro_env/bin/python -m telescopes.hst ic2163 sky                 run one step
+  astro_env/bin/python -m telescopes.hst ic2163 all --from sky
 
 Finished data are read from the target folder. New files go to --work, which defaults
 to ~/scratch/<target>/hst. A step takes files missing there from --saved, the output

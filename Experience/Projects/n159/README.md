@@ -27,10 +27,10 @@
 在儲存庫根目錄用 WSL／Linux 執行，需要 g++ 和 OpenMP。資料夾由 [config.py](../../../config.py) 的 `target_folder` 尋找，封存後在 `/mnt/d/Astronomy/N159/JWST/Proposal 5114`。放在別處時加 `--data`。
 
 ```bash
-jwst_env/bin/python -m targets n159 picture --crop 3424 5411 1080 768 --verify   # 中央黃星
-jwst_env/bin/python -m targets n159 picture --crop 4340 4680 1200 800 --verify   # 近距離星群
-jwst_env/bin/python -m targets n159 picture --verify                             # 全圖，約 3 分鐘
-jwst_env/bin/python -m targets n159 picture                                      # 輸出到 ~/scratch/n159/picture
+astro_env/bin/python -m targets n159 picture --crop 3424 5411 1080 768 --verify   # 中央黃星
+astro_env/bin/python -m targets n159 picture --crop 4340 4680 1200 800 --verify   # 近距離星群
+astro_env/bin/python -m targets n159 picture --verify                             # 全圖，約 3 分鐘
+astro_env/bin/python -m targets n159 picture                                      # 輸出到 ~/scratch/n159/picture
 ```
 
 `--crop X Y WIDTH HEIGHT` 用未旋轉成圖左上角為原點，從 0 起算。程式仍會計算框外射入的星芒。`--verify` 只逐像素比對第 55 版 TIFF，不寫檔。輸出含 RGB16 TIFF 和兩個方向的全尺寸 JPG，資料夾必須尚未存在。

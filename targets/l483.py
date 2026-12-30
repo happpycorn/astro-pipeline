@@ -3,6 +3,7 @@
 import json
 import os
 import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -168,7 +169,7 @@ def models(p):
     """STPSF stamps and exit pupils for the observing date, then the 60 arcsec wings."""
     script = Path(__file__).parents[1] / "Toolkit" / "stpsf_models.py"
     subprocess.run(
-        [config.STPSF_PYTHON, script, "pupils", WAVEFRONT, p.work / "psf", *BANDS],
+        [sys.executable, script, "pupils", WAVEFRONT, p.work / "psf", *BANDS],
         env={**os.environ, "STPSF_PATH": str(config.STPSF_DATA)},
         check=True,
     )

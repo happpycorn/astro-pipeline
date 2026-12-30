@@ -1,0 +1,28 @@
+# Direct dependencies of the one environment, astro_env, for every telescope.
+# requirements.txt is the full pinned set made from this file:
+#   uv pip compile --python-version 3.12 requirements.in -o requirements.txt
+# After a change, compare with the saved results listed in Experience/environment.md.
+
+# Shared
+numpy<2.4  # STPSF 2.2.0 needs it
+scipy==1.17.1
+astropy==7.2.0
+astroquery==0.4.11
+photutils==2.3.0
+reproject==0.19.0
+astroalign==2.6.2
+scikit-image==0.26.0
+tqdm==4.67.3
+matplotlib==3.10.8
+Pillow==12.2.0
+opencv-python-headless==4.13.0.92
+tifffile==2026.4.11
+
+# JWST. Do not pin gwcs: this version needs one below 0.27.
+jwst==1.20.2
+stpsf==2.2.0
+
+# Hubble. tweakwcs is also used by TweakReg of JWST.
+drizzlepac==3.11.0
+stwcs==1.7.7
+tweakwcs==0.8.12

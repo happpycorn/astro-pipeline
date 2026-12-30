@@ -12,7 +12,7 @@ Look up the symptom first. Each topic links the evidence to the method currently
 | Do the shadows look crushed, smeared, grainy or artificial? | [Dark areas and grain](Topics/shadows.md) | Agreement between undenoised bands, grain by exposure depth and the outer fade |
 | Can the color change without losing structure? | [Spectral models and color](Topics/color.md) | Loadings, reference luminance, RGB/Y, edge color and whole-frame shadow continuity |
 
-What nobody has solved or tested yet is in [open items](open-items.md).
+What nobody has solved or tested yet is in [open items](open-items.md). Package versions and what limits them are in [the environment notes](environment.md).
 
 ## Record the next experiment
 

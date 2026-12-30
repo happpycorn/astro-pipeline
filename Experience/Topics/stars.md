@@ -28,7 +28,7 @@ N159 trial 54 varied one source against fixed neighbors. Variant F matched the p
 For a replay, run from the repository root. `--verify` compares pixels with the saved version 55 and writes nothing.
 
 ```bash
-jwst_env/bin/python -m targets n159 picture --crop 3424 5411 1080 768 --verify
+astro_env/bin/python -m targets n159 picture --crop 3424 5411 1080 768 --verify
 ```
 
 Repeat with `--crop 4340 4680 1200 800` for the dense field. Omit `--verify` to write a picture from an [edited recipe](../../targets/n159.py). The [star model](../../Toolkit/starfield.py) and [spike geometry](../../Toolkit/cpp/stars.cpp) assume this catalog, orientation and scale. Refit them for a new field.

@@ -9,8 +9,8 @@ For linear, starless bands with calibrated PSFs, go to [53A/B](#restore-a-starle
 The default driver leaves deconvolution off. `python -m telescopes.jwst deconv` accepts one 2D FITS with pixels in HDU 0 or 1. For a mosaic with isolated stars, start on its native grid before cross-filter resampling. Set `IMAGE` to the input and use new output directories.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst deconv "${IMAGE:?}" -n 5 --size 31 -o rl-05 &&
-jwst_env/bin/python -m telescopes.jwst deconv "$IMAGE" -n 15 --psf rl-05/psf_used.fits -o rl-15
+astro_env/bin/python -m telescopes.jwst deconv "${IMAGE:?}" -n 5 --size 31 -o rl-05 &&
+astro_env/bin/python -m telescopes.jwst deconv "$IMAGE" -n 15 --psf rl-05/psf_used.fits -o rl-15
 ```
 
 - **Measure.** Inspect `psf_used.fits` and `deconv_report.png`. Adjust `--fwhm` and `--nsigma` for detection. A pedestal or off-center core can create false structure.
@@ -19,10 +19,10 @@ jwst_env/bin/python -m telescopes.jwst deconv "$IMAGE" -n 15 --psf rl-05/psf_use
 
 ## When stars are absent
 
-Use an empirical PSF measured on a matching pre-subtraction frame, or generate a candidate with [stpsf_models.py](stpsf_models.py) in the STPSF environment. Set `STPSF_PATH` to the installed reference directory (`STPSF_DATA` in [config.py](../config.py)). This example assumes NIRCam F115W.
+Use an empirical PSF measured on a matching pre-subtraction frame, or generate a candidate with [stpsf_models.py](stpsf_models.py). Set `STPSF_PATH` to the installed reference directory (`STPSF_DATA` in [config.py](../config.py)). This example assumes NIRCam F115W.
 
 ```bash
-stpsf_env/bin/python Toolkit/stpsf_models.py stamp --instrument NIRCam --filter F115W \
+astro_env/bin/python Toolkit/stpsf_models.py stamp --instrument NIRCam --filter F115W \
   --match "${IMAGE:?}" --output f115w-psf.fits
 ```
 
@@ -39,7 +39,7 @@ For the archived N159 data, set `D` to the external `Proposal 5114/53_N159_BandP
 
 ```bash
 for mode in A B; do
-  jwst_env/bin/python -m Toolkit restore "${D:?}/bands/F212N.fits" \
+  astro_env/bin/python -m Toolkit restore "${D:?}/bands/F212N.fits" \
     --psf "$D/PSF53.fits" --band F212N --mode "$mode" -o "F212N-53$mode.fits" || break
 done
 ```

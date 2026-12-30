@@ -28,6 +28,7 @@ RL 假設 Poisson 統計，要求資料非負。但天文成品扣完背景之�
 """
 
 import os
+import sys
 import time
 import warnings
 from pathlib import Path
@@ -42,7 +43,7 @@ from photutils.detection import DAOStarFinder
 from photutils.psf import EPSFBuilder, extract_stars
 from skimage.restoration import richardson_lucy
 
-from config import STPSF_DATA, STPSF_PYTHON
+from config import STPSF_DATA
 from telescopes.jwst.settings import DECONV_PSF_FOV, DECONV_PSF_SIZE, PCA_TMP_DIR
 
 
@@ -305,8 +306,7 @@ def make_theoretical_psf(instrument, filt, match_image, out_path, size=None, fov
     """
     以子行程呼叫 `Toolkit/stpsf_models.py stamp` 產生理論 PSF，回傳輸出路徑。
 
-    跨虛擬環境是刻意的：stpsf 要求 numpy<2.4.0 而管線這邊是 2.4.4，裝在一起
-    會把 numpy 降級。用子行程 + FITS 檔當介面，兩邊互不干擾。
+    用同一個 Python 開子行程，STPSF_PATH 只設給它，結果以 FITS 檔交回。
 
     instrument 接受 MAST 的寫法 (例如 "NIRCAM/IMAGE")，會轉成 stpsf 的類別名。
     """
@@ -317,15 +317,13 @@ def make_theoretical_psf(instrument, filt, match_image, out_path, size=None, fov
     if not mapped:
         raise ValueError(f"不支援的儀器 {instrument}，無法產生理論 PSF。")
 
-    py, data = Path(STPSF_PYTHON), Path(STPSF_DATA)
-    if not py.is_file():
-        raise FileNotFoundError(f"找不到 stpsf 環境的直譯器 {py}")
+    data = Path(STPSF_DATA)
     if not data.is_dir():
         raise FileNotFoundError(f"找不到 stpsf 資料目錄 {data}")
 
     script = Path(__file__).resolve().parents[2] / "Toolkit" / "stpsf_models.py"
     cmd = [
-        str(py),
+        sys.executable,
         str(script),
         "stamp",
         "--instrument",

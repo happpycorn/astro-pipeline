@@ -17,7 +17,7 @@ If you already have a model image in the same units and on the same grid, go dir
 Measure positions and fluxes per band. For a surface-brightness image, converting catalog flux in Jy to the required pixel sum involves the pixel solid angle and unit scale. The tool does no detection, photometric conversion or fitting. Set `BAND`, `PSF` and `CATALOG` to existing files.
 
 ```bash
-jwst_env/bin/python -m Toolkit star-model "${BAND:?}" \
+astro_env/bin/python -m Toolkit star-model "${BAND:?}" \
   --psf "${PSF:?}" --catalog "${CATALOG:?}" -o stars-linear.fits
 ```
 
@@ -26,7 +26,7 @@ jwst_env/bin/python -m Toolkit star-model "${BAND:?}" \
 ## Subtract and inspect
 
 ```bash
-jwst_env/bin/python -m Toolkit subtract-stars "${BAND:?}" stars-linear.fits -o residual.fits
+astro_env/bin/python -m Toolkit subtract-stars "${BAND:?}" stars-linear.fits -o residual.fits
 ```
 
 Check a bright isolated star, a crowded region, a dark patch and long spikes with one stretch. The residual can go negative. Dipoles suggest an offset. A broad trough suggests over-subtraction or a pedestal. Verify that the residual plus the model recovers the band within float32 precision on valid pixels. Keep core repair and nonlinear removal as separate trials. [N159's later recipe](../Experience/Topics/stars.md) includes a wide-field PSF, StarNet and repairs requiring external data.

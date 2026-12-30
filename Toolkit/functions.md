@@ -14,7 +14,7 @@ Look here before writing a function. If something close exists, give it a parame
 | Rectangular steps between amplifiers | [seams.py](seams.py) | Compares a band with a nearby one. N159 and L483 |
 | Uneven sky between camera chips | [chipsky.py](chipsky.py) | Few additive terms, with held-out checks |
 | Bad pixels, gaps and missing corners | [repair.py](repair.py) | [groups.py](groups.py) finds what only one exposure group added |
-| Theoretical JWST PSF | [stpsf_models.py](stpsf_models.py) | Run with `stpsf_env`. `stamp` and `pupils` |
+| Theoretical JWST PSF | [stpsf_models.py](stpsf_models.py) | `stamp` and `pupils`. Needs `STPSF_PATH` |
 | Wide PSF wings and restoration kernels | [psf.py](psf.py) | |
 | Find stars and measure them | [starfind.py](starfind.py) | Whole catalog with blends and spike angles |
 | Subtract many bright stars | [starfit.py](starfit.py) | Wings to 60 arcsec, StarNet, smooth repair |
@@ -45,7 +45,7 @@ Look here before writing a function. If something close exists, give it a parame
 | Bands onto one canvas | [alignment.py](../telescopes/jwst/alignment.py) |
 | Richardson–Lucy, PCA, blind NMF | [deconv.py](../telescopes/jwst/deconv.py), [pca.py](../telescopes/jwst/pca.py), [nmf.py](../telescopes/jwst/nmf.py) |
 
-## Hubble: `python -m telescopes.hst`, with `hst_env`
+## Hubble: `python -m telescopes.hst`
 
 | Job | Module |
 |---|---|

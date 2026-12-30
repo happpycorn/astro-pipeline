@@ -246,14 +246,14 @@ F1 在分析格只平滑色帶位置與彩度，位置用原值、σ4.5 和 σ10
 數值和步驟在 [ic2163.py](../../../targets/ic2163.py)、[_ic2163_bands.py](../../../targets/_ic2163_bands.py) 和 [_ic2163_hst.py](../../../targets/_ic2163_hst.py)。每一步缺的輸入會改讀目標資料夾裡已完成的成品，所以可以只重跑其中一步。
 
 ```bash
-hst_env/bin/python -m telescopes.hst ic2163            # 列出 HST 的步驟
-jwst_env/bin/python -m targets ic2163             # 列出 MIRI、修補、星點到桌布的步驟
-jwst_env/bin/python -m targets ic2163 picture     # 只重做第 20 版桌布，約一分鐘
+astro_env/bin/python -m telescopes.hst ic2163            # 列出 HST 的步驟
+astro_env/bin/python -m targets ic2163             # 列出 MIRI、修補、星點到桌布的步驟
+astro_env/bin/python -m targets ic2163 picture     # 只重做第 20 版桌布，約一分鐘
 ```
 
 2026-12-26 重寫後的核對結果：
 
-- 第 20 版的 PNG 和三張 JPG 與舊檔完全相同。
+- 第 20 版的 PNG 和三張 JPG 與舊檔完全相同。同日改用合併後的 `astro_env`，PNG 有 1438 個數值差 1/65535，見[環境紀錄](../../environment.md)。
 - HST 各階段從舊的輸入重跑，拼圖、定位、降噪結果相同，天空常數最多差 9 × 10⁻¹¹。宇宙射線標記重跑了 25 組中的 4 組。整條 HST 流程沒有從頭連續跑過。
 - F336W、F770W 銳化層和 MIRI PSF 有捨入等級的差異，最大 2.4 × 10⁻⁴，訊號約 6 到 20。
 - MIRI 的 `columns`、`plane`、`flat` 需要對齊後的曝光檔，那些檔案在 2026-12-24 刪掉了，只能分段核對，要重跑得從 UNCAL 開始。

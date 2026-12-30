@@ -1,7 +1,7 @@
-"""Theoretical JWST PSFs. Run this file with stpsf_env, whose NumPy is older than jwst_env's.
+"""Theoretical JWST PSFs. Run this file with STPSF_PATH set.
 
-  STPSF_PATH=<config.STPSF_DATA> stpsf_env/bin/python Toolkit/stpsf_models.py stamp --help
-  STPSF_PATH=<config.STPSF_DATA> stpsf_env/bin/python Toolkit/stpsf_models.py pupils --help
+  STPSF_PATH=<config.STPSF_DATA> astro_env/bin/python Toolkit/stpsf_models.py stamp --help
+  STPSF_PATH=<config.STPSF_DATA> astro_env/bin/python Toolkit/stpsf_models.py pupils --help
 
 `stamp` averages detectors into one kernel on the pixel scale of a mosaic, for
 deconvolution. `pupils` writes the oversampled stamps and exit pupils that Toolkit.psf

@@ -3,10 +3,11 @@
 import os
 from pathlib import Path
 
-from config import ARCHIVE_DIR
+from config import ROOT_DIR
 
-# 參考資料跟觀測目標無關，刻意跟 ROOT_DIR 脫鉤。CRDS 快取 91 GB，重新下載要很久。
-CRDS_DIR = ARCHIVE_DIR / "_Reference" / "CRDS_cache"
+# CRDS 參考檔快取 (~95 GB) 放在 C 槽 NVMe SSD 上與觀測目標、stpsf_data 並列，
+# 避免 Stage 1/2 校正讀參考檔時卡在 D 槽傳統硬碟。
+CRDS_DIR = ROOT_DIR / "CRDS_cache"
 
 # ==========================================
 # 📚 CRDS 參考檔快取設定

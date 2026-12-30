@@ -347,6 +347,8 @@ Siril 匯入序列會把檔案改名成 `R_00001.fits`…，對應表寫在 `*_c
 
 ### 為什麼需要兩個虛擬環境
 
+> 2026-12-26 起所有功能共用 `astro_env`，見 [環境紀錄](Experience/environment.md)。以下是當時的做法，參考資料的下載方式仍適用。
+
 `stpsf` (原 WebbPSF) 要求 `numpy<2.4.0`，而 `jwst_env` 用的是 2.4.4。裝在一起會把 numpy 降級，連帶影響 Stage 1&2 的 worker 子行程。所以 stpsf 另外裝在 `stpsf_env`，`core/deconv.py` 的 `make_theoretical_psf` 以子行程呼叫 `make_psf.py`，兩邊靠 FITS 檔當介面。
 
 兩者都不進版控。放置位置刻意分開：**`stpsf_env/` 留在專案目錄旁**（跟 `jwst_env` 一致，那是環境不是資料），**129 MB 的參考資料放在 `ROOT_DIR/stpsf_data/`**，跟 `CRDS_cache` 同一層 —— 兩者性質相同，都是外部下載的參考檔，集中在資料碟才好備份與搬移。

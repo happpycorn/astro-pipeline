@@ -25,7 +25,7 @@ In `04_stage3/_bg_offsets_cache_*.json`, match `input_signatures` to the actual 
 To compare the overlap estimators on the same pixels, run [the comparison](../../telescopes/jwst/background_check.py) from the repository root with `STAGE3` set to a directory containing the tweakreg slices.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst compare-background "$STAGE3" \
+astro_env/bin/python -m telescopes.jwst compare-background "$STAGE3" \
   -o background-comparison.json --limit 48 -k 10
 ```
 

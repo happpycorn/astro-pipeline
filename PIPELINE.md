@@ -25,7 +25,7 @@
 
 ```bash
 # 從儲存庫根目錄執行，輸出路徑可換成另一個尚未存在的位置
-jwst_env/bin/python -m telescopes.jwst align "Proposal 5114" \
+astro_env/bin/python -m telescopes.jwst align "Proposal 5114" \
   --tasks Experience/Projects/n159/tasks.json -o "$HOME/n159-alignment-check"
 ```
 

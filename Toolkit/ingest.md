@@ -9,7 +9,7 @@ Use a proposal ID, a resolvable target name or both. [Scout](../telescopes/jwst/
 Scout writes the file given with `-o`, by default `pipeline_tasks.json`, and replaces an existing one. Give a new name to keep the current selection. Substitute the proposal you need.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst scout --proposal 5114 -o "$HOME/jwst-5114.json"
+astro_env/bin/python -m telescopes.jwst scout --proposal 5114 -o "$HOME/jwst-5114.json"
 ```
 
 For a sky search, pass `--target "LHA 120-N 159" --radius 3` with or without the proposal. Radius is in arcminutes. Proposal-only searches use null coordinates and can include multiple fields. Keep `ra`, `dec` and `search_radius_arcmin` in the file. Missing the `ra` key invokes legacy name resolution.
@@ -26,7 +26,7 @@ For a sky search, pass `--target "LHA 120-N 159" --radius 3` with or without the
 This command can download and process a large dataset.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst run --tasks "$HOME/jwst-5114.json"
+astro_env/bin/python -m telescopes.jwst run --tasks "$HOME/jwst-5114.json"
 ```
 
 To process only named filters, add `--filters F115W F140M`. Explicit names override `enabled`, including disabled rows. Add `--attempts 3` to retry failed bands, for example after a network error.

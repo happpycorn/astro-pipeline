@@ -24,7 +24,7 @@ ARCHIVE_DIR = Path("/mnt/d/Astronomy")
 # StarNet v2 的 Windows 命令列版。
 STARNET_DIR = Path("/mnt/c/Users/happp/Documents/StarNetv2CLI_Win")
 # GraXpert 的啟動腳本。
-GRAXPERT = Path.home() / "tools" / "graxpert" / "run.sh"
+GRAXPERT = Path(__file__).parent / "tools" / "graxpert" / "run.sh"
 
 
 def target_folder(place):
@@ -44,7 +44,5 @@ MAX_THREADS = "8"
 os.environ["OMP_NUM_THREADS"] = MAX_THREADS
 os.environ["OPENBLAS_NUM_THREADS"] = MAX_THREADS
 
-# STPSF (原 WebbPSF) 的環境與 129 MB 參考資料。它要求 numpy<2.4.0，和 jwst_env 衝突，
-# 所以裝在自己的虛擬環境，以子行程呼叫、靠 FITS 檔當介面。
-STPSF_PYTHON = Path(__file__).parent / "stpsf_env" / "bin" / "python"
+# STPSF (原 WebbPSF) 的 129 MB 參考資料。
 STPSF_DATA = ROOT_DIR / "stpsf_data" / "stpsf-data"

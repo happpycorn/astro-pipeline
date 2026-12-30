@@ -11,9 +11,9 @@ The standalone command `python -m telescopes.jwst deconv` uses tiled Richardson�
 ```bash
 trial=$(mktemp -d) || exit 1
 printf 'Results in %s\n' "$trial"
-jwst_env/bin/python -m telescopes.jwst deconv "${IMAGE:?Set IMAGE to a Stage 3 FITS}" \
+astro_env/bin/python -m telescopes.jwst deconv "${IMAGE:?Set IMAGE to a Stage 3 FITS}" \
   -n 5 -o "$trial/first" &&
-jwst_env/bin/python -m telescopes.jwst deconv "$IMAGE" \
+astro_env/bin/python -m telescopes.jwst deconv "$IMAGE" \
   --psf "$trial/first/psf_used.fits" -n 15 -o "$trial/second"
 ```
 
@@ -23,7 +23,7 @@ Run trials sequentially. [The implementation](../../telescopes/jwst/deconv.py) s
 | --- | --- |
 | Dark squares the size of the kernel | Inspect the PSF pedestal. Local background subtraction plus outer-ring correction reduced the N159 outer-to-peak ratio from 0.00190 to 0.000316. The empirical path warns above 0.001. Revisit star selection, `--nsigma` and `--size`. |
 | Rings, granular shadows or bright rims near gaps | Compare identical stretches of bright stars, faint sky, tile boundaries and coverage edges. Prefer fewer iterations if texture follows noise or masking. |
-| Too few isolated stars | Use [stpsf_models.py](../../Toolkit/stpsf_models.py) `stamp` in `stpsf_env` with `STPSF_PATH`, the correct instrument and filter, and `--match "$IMAGE"`. Inspect the odd-sized kernel and its orientation before passing it via `--psf`. Matching WCS pixel scale alone cannot reproduce the mosaic's effective blur. |
+| Too few isolated stars | Use [stpsf_models.py](../../Toolkit/stpsf_models.py) `stamp` with `STPSF_PATH`, the correct instrument and filter, and `--match "$IMAGE"`. Inspect the odd-sized kernel and its orientation before passing it via `--psf`. Matching WCS pixel scale alone cannot reproduce the mosaic's effective blur. |
 
 The [Stage 7 log](../../NOTES.md) records F115W widths of 1.95 px for STPSF and 2.52 px for the empirical PSF. The narrower model yielded a smaller peak gain in this test (2.37× vs 2.81×). Use measured controls when choosing between them.
 

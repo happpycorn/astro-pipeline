@@ -7,7 +7,7 @@ Use registered single-channel FITS on one grid. Check band identities, scaling, 
 ## Explore a new target
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst pca "${TARGET:?}" -i 05_Aligned \
+astro_env/bin/python -m telescopes.jwst pca "${TARGET:?}" -i 05_Aligned \
   -p 'aligned_*.fits' -n 3 -o pca-trial-01
 ```
 

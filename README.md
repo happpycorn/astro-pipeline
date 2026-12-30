@@ -16,24 +16,19 @@ Build mosaics from JWST and Hubble exposures, diagnose uneven backgrounds, and t
 
 ## Run locally
 
-From the repository root on WSL/Linux with Python 3.12, create the main environment. Rendering star fields also needs g++ with OpenMP.
+From the repository root on WSL/Linux with Python 3.12, create the environment. Every telescope and target uses it. Rendering star fields also needs g++ with OpenMP.
 
 ```bash
-python3.12 -m venv jwst_env
-jwst_env/bin/python -m pip install -r requirements-jwst.txt
-jwst_env/bin/python -m Toolkit --help
-PYTHONDONTWRITEBYTECODE=1 jwst_env/bin/python -m unittest discover -s tests -v
-PYTHONDONTWRITEBYTECODE=1 hst_env/bin/python -m unittest discover -s tests/hst   # Hubble
+python3.12 -m venv astro_env
+astro_env/bin/python -m pip install -r requirements.txt
+astro_env/bin/python -m Toolkit --help
+PYTHONDONTWRITEBYTECODE=1 astro_env/bin/python -m unittest discover -s tests -v
+PYTHONDONTWRITEBYTECODE=1 astro_env/bin/python -m unittest discover -s tests/hst   # Hubble
 ```
 
-Of the six standalone [FITS operations](Toolkit/README.md#fits-layer-conventions), five use only NumPy, SciPy and Astropy. The per-band `restore` command also needs OpenCV. Tests use synthetic inputs. To generate theoretical PSFs, create a separate environment for STPSF's NumPy requirement and set `STPSF_PATH` to its reference directory. See Stage 7 in [the log](NOTES.md).
+Of the six standalone [FITS operations](Toolkit/README.md#fits-layer-conventions), five use only NumPy, SciPy and Astropy. The per-band `restore` command also needs OpenCV. Tests use synthetic inputs. Theoretical PSFs also need the STPSF reference files at `STPSF_DATA` in [config.py](config.py). Stage 7 in [the log](NOTES.md) tells how to download them.
 
-```bash
-python3.12 -m venv stpsf_env
-stpsf_env/bin/python -m pip install -r requirements-stpsf.txt
-```
-
-Hubble runs in a third environment, [requirements-hst.txt](requirements-hst.txt), because DrizzlePac pins its versions. See [the setup](Experience/Projects/ic2163-ngc2207/hst/README.md#重跑).
+Direct dependencies are in [requirements.in](requirements.in), and [requirements.txt](requirements.txt) pins the full set. Read [the environment notes](Experience/environment.md) before changing a version.
 
 ## Before processing observations
 
@@ -49,7 +44,7 @@ Hubble runs in a third environment, [requirements-hst.txt](requirements-hst.txt)
 |---|---|---|
 | [Toolkit](Toolkit/) | Operations for any telescope: common grid, PSF, stars, separation, restoration, tone, color, export | `python -m Toolkit --help` |
 | [telescopes/jwst](telescopes/jwst/) | JWST download, calibration, stacking and alignment | `python -m telescopes.jwst run`, `python -m telescopes.jwst --help` |
-| [telescopes/hst](telescopes/hst/) | Hubble cosmic rays, registration, drizzle, sky and mosaics | `hst_env/bin/python -m telescopes.hst ic2163` |
+| [telescopes/hst](telescopes/hst/) | Hubble cosmic rays, registration, drizzle, sky and mosaics | `astro_env/bin/python -m telescopes.hst ic2163` |
 | [targets](targets/) | Values and step list of each finished picture | `python -m targets` |
 
 A new telescope gets its own folder under `telescopes/` for download and calibration. Everything after the calibrated mosaic is shared. The programs from before the merge are at tag `before-unify`.

@@ -38,7 +38,7 @@ Inspect [the row subtraction trials](../Topics/background.md#destriping-trials-o
 A [small saved comparison](l483-f187n-overlap.json) uses the six central slices of 96 in `L483/F187N/04_stage3/`. Ten common overlaps yielded graph residual RMS 0.05236 for the clipped median and 0.03081 for the mode. This checks the comparison tool on real pixels. It does not establish full-field flatness. To repeat on the same inventory, set `D` to the L483 directory.
 
 ```bash
-jwst_env/bin/python -m telescopes.jwst compare-background "${D:?}/F187N/04_stage3" \
+astro_env/bin/python -m telescopes.jwst compare-background "${D:?}/F187N/04_stage3" \
   --limit 6 -k 10 -o l483-overlap-new.json
 ```
 

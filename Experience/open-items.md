@@ -22,6 +22,7 @@ Collected on 2026-12-26 from both project logs while the programs were merged. O
 - **F2100W alignment.** The star scatter is zero before and after, so this check cannot tell agreement from no match.
 - **`DESTRIPE_CONTAM_THRESHOLD`** has not been tried on a crowded field.
 - **ZTF.** There is no ZTF code yet. It needs a download and calibration step only. The common grid, star, background, separation and picture modules do not depend on the telescope.
+- **Temporary folder for large mosaics.** `LOCAL_TMP_ROOT` in `telescopes/jwst/settings.py` is under `/tmp`, chosen as a disk. On 2026-12-26 `/tmp` was a memory disk of 5.9 GB, shared with 11 GB of memory. 16 slices of F300M fit. Move it to `/var/tmp` before a large stack.
 
 ## Steps that were only checked in parts
 
@@ -31,20 +32,6 @@ Collected on 2026-12-26 from both project logs while the programs were merged. O
 | IC 2163 MIRI `columns`, `plane`, `flat` | Column offsets from the CAL files, and the saved corrections applied again | A full run. The aligned exposures were deleted on 2026-12-24, so it starts from UNCAL |
 | IC 2163 `restored` | F555W with a new GraXpert run | F814W |
 | N159 exposure rule `159S` | Unit test | No exposures of N159 are left on the disks to try it on |
-
-## One environment instead of three
-
-`jwst_env`, `hst_env` and `stpsf_env` can probably become one. On 2026-12-26 `uv pip compile` for Python 3.12 found one set that satisfies all three. Nothing was installed or compared yet.
-
-Input: `requirements-jwst.txt` with `numpy<2.4` in place of its NumPy pin, plus `drizzlepac==3.11.0`, `stwcs==1.7.7` and `stpsf==2.2.0`. Do not pin `gwcs`: JWST 1.20.2 needs a version below 0.27.
-
-| From | Main changes |
-|---|---|
-| `jwst_env` | numpy 2.4.4 to 2.3.5, tweakwcs 0.8.12 to 0.9.4. Try pinning tweakwcs to 0.8.12 |
-| `hst_env` | numpy 2.4.2 to 2.3.5, scipy 1.18.1 to 1.17.1, gwcs 1.0.4 to 0.26.1, tweakwcs as above |
-| `stpsf_env` | astropy 8.0.1 to 7.2.0, photutils 3.0.0 to 2.3.0, scipy 1.18.1 to 1.17.1, poppy 1.1.2 to 1.2.1 |
-
-Build it as a separate folder and keep the three until these agree with the saved results: all tests, `n159 picture --verify`, IC 2163 version 20, L483 version 11, Hubble `matched F439W`, a Stage 3 mosaic with TweakReg, and an STPSF stamp. Then `STPSF_PYTHON` in `config.py`, the requirement files and the guides need the new name. `telescopes/hst/__main__.py` sets its own thread counts and must keep them.
 
 ## Labels to watch
 
